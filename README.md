@@ -1,14 +1,16 @@
 # mamta-soap-website
 
 Single-page marketing site for **Mamta Soap Works** — manufacturers of fabric washing soap,
-dishwash detergent liquid, detergent powder and fabric cleaner in Ulhasnagar since 1978.
+dishwash detergent gel, fabric cleaner and multipurpose gel in Ulhasnagar since 1978.
 Deployed to `mamtasoapworks.com` via GitHub Pages from the `single_page` branch.
 
 ## Project structure
 
-- **index.html** — the entire page: navbar, hero, marquee, about, "what sets us apart",
-  process, product catalogue, FAQ, contact and footer, plus one inline `<script>` holding
-  all behaviour and a JSON-LD structured-data block.
+- **index.html** — the entire page: header, hero, marquee, product catalogue, "what sets us
+  apart", about, FAQ, contact and footer, plus an inline SVG icon sprite, one inline
+  `<script>` holding all behaviour and a JSON-LD structured-data block. The product
+  catalogue sits directly under the hero on purpose — showing the range is the point of
+  the page.
 - **css/common.css** — the design system: colour/typography tokens, every component, the
   responsive breakpoints and the animation keyframes.
 - **images/** — product photography, logo and favicon.
@@ -27,15 +29,16 @@ python3 -m http.server 8000
 ```
 
 Use a server rather than opening `index.html` directly — relative asset paths and the CDN
-font/icon links behave better over `http://`.
+font link behave better over `http://`.
 
 ## Editing the product range
 
-All thirteen products are written directly in `index.html` as `<article class="product">`
+All ten products are written directly in `index.html` as `<article class="product">`
 blocks inside `#productsGrid` — they are real markup so search engines index them without
 running JavaScript. Copy an existing block and edit the image, title, description and the
-two `<span class="spec">` pills. Copy image paths verbatim; several filenames contain
-literal spaces.
+`<span class="spec">` pills. Copy image paths verbatim; several filenames contain
+literal spaces. Keep `src` as the first attribute of the `<img>` — `tools/seo-sync.py`
+matches on it.
 
 Two things to update alongside it:
 
@@ -45,7 +48,7 @@ Two things to update alongside it:
 ## Keeping SEO data in sync
 
 `tools/seo-sync.py` reads `index.html` and regenerates the JSON-LD block (Organization,
-WebSite, WebPage, the 13-item product `ItemList` and the `FAQPage`) plus `sitemap.xml`.
+WebSite, WebPage, the 10-item product `ItemList` and the `FAQPage`) plus `sitemap.xml`.
 Run it after changing products, FAQ entries or image alt text:
 
 ```bash
@@ -80,8 +83,9 @@ browser, shows errors inline, and returns the visitor to `/?sent=1` for a succes
 
 ## Notes
 
-- No JavaScript frameworks — plain HTML, CSS and vanilla JS. The only external resources are
-  Google Fonts (Fraunces + Plus Jakarta Sans) and the bootstrap-icons font.
+- No JavaScript frameworks and no third-party CSS — plain HTML, CSS and vanilla JS. Google
+  Fonts (Bricolage Grotesque + Manrope) is the only external resource; icons are an inline
+  SVG sprite rather than an icon font.
 - Content stays visible if JavaScript fails: the animated start states are gated behind a
   `.js` class that the script adds on startup.
 - Animation is disabled automatically for visitors who set `prefers-reduced-motion`.
