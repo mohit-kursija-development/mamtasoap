@@ -177,7 +177,7 @@
               <dd class="stat__label">Years making soap</dd>
             </div>
             <div class="stat">
-              <dt class="stat__num" data-count="10">10</dt>
+              <dt class="stat__num" data-count="9">9</dt>
               <dd class="stat__label">Products in the range</dd>
             </div>
             <div class="stat">
@@ -196,18 +196,9 @@
             <img src="images/rk_soap.jpeg" alt="RK washing soap bar in lather and bubbles — Jain sabun made by Mamta Soap Works, Ulhasnagar" width="1280" height="1280" fetchpriority="high">
           </figure>
 
-          <figure class="stage__float">
-            <img src="images/rk_new_3lit.jpg" alt="RK Fabric Cleaner 3 litre bottle for machine and bucket wash — Mamta Soap Works" width="1066" height="1600" loading="lazy" decoding="async">
-            <figcaption>New · Fabric Cleaner</figcaption>
-          </figure>
-
           <span class="stage__chip stage__chip--a">
             <svg class="ico" aria-hidden="true"><use href="#i-leaf"></use></svg>
             Jain soap · no animal fat
-          </span>
-          <span class="stage__chip stage__chip--b">
-            <svg class="ico" aria-hidden="true"><use href="#i-box"></use></svg>
-            Cartons of 2 – 60 pcs
           </span>
         </div>
       </div>
@@ -227,6 +218,104 @@
         </div>
       </div>
     </div>
+
+    <!-- ===================== Spotlight — RK Fabric Cleaner =====================
+         A single-product feature for the flagship liquid, sitting between the
+         marquee and the catalogue. Two things about it are load-bearing:
+
+         1. Both photographs are finished pack creatives that carry their own
+            pink background, so unlike `.product__media` they must NOT be
+            blended — see the note on `.gallery__slide` in common.css.
+         2. The gallery is a real scroll-snap overflow container, so swipe,
+            trackpad and arrow keys work with the script dead; the arrows and
+            dots are enhancement and are shown only under `.js`. -->
+    <section class="section section--spotlight" id="fabric-cleaner">
+      <div class="container">
+        <div class="spot">
+          <div class="spot__visual" data-reveal="left">
+            <div class="gallery">
+              <div class="gallery__track" id="fabGallery" tabindex="0" role="group" aria-label="RK Fabric Cleaner photographs — scroll or swipe to see both">
+                <figure class="gallery__slide">
+                  <img src="images/RK_BG_new.jpeg" alt="RK Fabric Cleaner 5 litre bottle standing among stacks of freshly washed colourful clothes — kapde dhone ka liquid by Mamta Soap Works, Ulhasnagar" width="954" height="1200" loading="lazy" decoding="async">
+                </figure>
+                <figure class="gallery__slide">
+                  <img src="images/RK_FAB_HOW_TO.jpeg" alt="How to use RK Fabric Cleaner — 40 ml for a normal machine load, 60 ml for a full load, or a 30 minute soak for bucket wash" width="800" height="1200" loading="lazy" decoding="async">
+                </figure>
+              </div>
+
+            </div>
+
+            <!-- Controls sit under the frame, not over it: both creatives run
+                 artwork to the very edge, and overlaid arrows covered it. -->
+            <div class="gallery__ctrl">
+              <button class="gallery__nav gallery__nav--prev" type="button" aria-label="Previous photo">
+                <svg class="ico" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+              </button>
+              <div class="gallery__dots" id="fabGalleryDots">
+                <button class="gallery__dot is-active" type="button" aria-label="Show the 5 litre pack" aria-current="true"></button>
+                <button class="gallery__dot" type="button" aria-label="Show the directions for use"></button>
+              </div>
+              <button class="gallery__nav gallery__nav--next" type="button" aria-label="Next photo">
+                <svg class="ico" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="spot__copy">
+            <p class="eyebrow" data-reveal="right">New pack · Fabric Cleaner</p>
+            <!-- Deliberately NOT "Unbeatable brightness / Unmatched freshness":
+                 that line is already printed across the top of the pack
+                 creative in the gallery, and repeating it beside the photo
+                 reads as a duplicate. -->
+            <h2 class="sec-title" data-reveal="right" style="--d:80ms">
+              Machine or bucket.<br>One bottle does both.
+            </h2>
+            <p class="spot__tagline" lang="hi" data-reveal="right" style="--d:140ms">
+              करें इस्तेमाल… देखें कमाल…
+            </p>
+            <p class="lede" data-reveal="right" style="--d:200ms">
+              RK Fabric Cleaner is our liquid detergent for <span lang="hi-Latn">kapde</span>,
+              suitable for both machine and bucket wash. It keeps clothes looking new and
+              smelling fresh with every single wash — and it ships in 3 litre and 5 litre
+              bottles, for the retail shelf and for wholesale alike.
+            </p>
+
+            <ul class="spot__points">
+              <li class="spot__point" data-reveal="right" style="--d:260ms">
+                <span class="spot__point-icon"><svg class="ico" aria-hidden="true"><use href="#i-sparkle"></use></svg></span>
+                <b>Deep cleaning</b>
+                <span>Removes tough stains and dirt effectively.</span>
+              </li>
+              <li class="spot__point" data-reveal="right" style="--d:320ms">
+                <span class="spot__point-icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+                <b>Fabric care</b>
+                <span>Gentle on clothes and safe for everyday use.</span>
+              </li>
+              <li class="spot__point" data-reveal="right" style="--d:380ms">
+                <span class="spot__point-icon"><svg class="ico" aria-hidden="true"><use href="#i-drop"></use></svg></span>
+                <b>Long-lasting freshness</b>
+                <span>Leaves clothes soft, fresh and vibrant.</span>
+              </li>
+            </ul>
+
+            <div class="spot__specs" data-reveal="right" style="--d:500ms">
+              <span class="spec">5 ltr bottle</span>
+              <span class="spec">3 ltr bottle</span>
+              <span class="spec">Machine &amp; bucket wash</span>
+            </div>
+
+            <div class="spot__actions" data-reveal="right" style="--d:560ms">
+              <a class="btn btn--accent" href="#contact" data-enquire="RK Fabric Cleaner (5 ltr bottle)">
+                Enquire about this
+                <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+              </a>
+              <a class="btn btn--ghost" href="#products">See the full range</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
 
     <!-- ===================== Products =====================
          Products sit directly under the hero: showing the range is the whole
@@ -254,9 +343,9 @@
         </div>
 
         <div class="filters" id="filters" role="group" aria-label="Filter products by category" data-reveal>
-          <button type="button" class="chip is-active" data-cat="All" aria-pressed="true">All <span>10</span></button>
+          <button type="button" class="chip is-active" data-cat="All" aria-pressed="true">All <span>9</span></button>
           <button type="button" class="chip" data-cat="Washing Soap" aria-pressed="false">Washing Soap <span>4</span></button>
-          <button type="button" class="chip" data-cat="Dishwash Gel" aria-pressed="false">Dishwash Gel <span>2</span></button>
+          <button type="button" class="chip" data-cat="Dishwash Gel" aria-pressed="false">Dishwash Gel <span>1</span></button>
           <button type="button" class="chip" data-cat="Fabric Cleaner" aria-pressed="false">Fabric Cleaner <span>2</span></button>
           <button type="button" class="chip" data-cat="Multipurpose Gel" aria-pressed="false">Multipurpose Gel <span>2</span></button>
         </div>
@@ -306,9 +395,9 @@
 
           <article class="product" data-cat="Washing Soap">
             <div class="product__media">
-              <img src="images/6 -  - 5X7.jpg" alt="Ramesh Washing Soap 850 g Jain soap packet in blue and yellow wrapper — Mamta Soap Works, Ulhasnagar" width="857" height="1200" loading="lazy" decoding="async">
+              <img src="images/6 -  - 5X7.jpg" alt="Ramesh Washing Soap 800 g Jain soap packet in blue and yellow wrapper — Mamta Soap Works, Ulhasnagar" width="857" height="1200" loading="lazy" decoding="async">
               <span class="product__badge">Washing Soap</span>
-              <button class="product__zoom" type="button" aria-label="View Ramesh Washing Soap 850 g packet larger">
+              <button class="product__zoom" type="button" aria-label="View Ramesh Washing Soap 800 g packet larger">
                 <svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg>
               </button>
             </div>
@@ -316,9 +405,9 @@
               <h3 class="product__title">Ramesh Washing Soap</h3>
               <p class="product__desc">Jain washing soap bar (RK sabun) for everyday kapda washing — made from plant-based oils with no animal fat.</p>
               <div class="product__specs">
-                <span class="spec">850 g packet</span><span class="spec">10 packets per box</span>
+                <span class="spec">800 g packet</span><span class="spec">10 packets per box</span>
               </div>
-              <a class="product__cta" href="#contact" data-enquire="Ramesh Washing Soap (850 g packet)">
+              <a class="product__cta" href="#contact" data-enquire="Ramesh Washing Soap (800 g packet)">
                 Enquire about this
                 <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
               </a>
@@ -327,9 +416,9 @@
 
           <article class="product" data-cat="Washing Soap">
             <div class="product__media">
-              <img src="images/8 -  - 5X7.jpg" alt="Mamta's RK Soap 750 g yellow packet with coconut oil — Jain washing soap by Mamta Soap Works, Ulhasnagar" width="1200" height="857" loading="lazy" decoding="async">
+              <img src="images/8 -  - 5X7.jpg" alt="Mamta's RK Soap 700 g yellow packet with coconut oil — Jain washing soap by Mamta Soap Works, Ulhasnagar" width="1200" height="857" loading="lazy" decoding="async">
               <span class="product__badge">Washing Soap</span>
-              <button class="product__zoom" type="button" aria-label="View RK Soap 750 g packet larger">
+              <button class="product__zoom" type="button" aria-label="View RK Soap 700 g packet larger">
                 <svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg>
               </button>
             </div>
@@ -337,9 +426,9 @@
               <h3 class="product__title">RK Soap</h3>
               <p class="product__desc">Jain washing soap bar (RK sabun) for everyday kapda washing — made from plant-based oils with no animal fat.</p>
               <div class="product__specs">
-                <span class="spec">750 g packet</span><span class="spec">8 packets per box</span>
+                <span class="spec">700 g packet</span><span class="spec">8 packets per box</span>
               </div>
-              <a class="product__cta" href="#contact" data-enquire="RK Soap (750 g packet)">
+              <a class="product__cta" href="#contact" data-enquire="RK Soap (700 g packet)">
                 Enquire about this
                 <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
               </a>
@@ -361,27 +450,6 @@
                 <span class="spec">1 ltr per bottle</span><span class="spec">6 bottles per box</span>
               </div>
               <a class="product__cta" href="#contact" data-enquire="RK Dishwash Gel (1 ltr per bottle)">
-                Enquire about this
-                <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
-              </a>
-            </div>
-          </article>
-
-          <article class="product" data-cat="Dishwash Gel">
-            <div class="product__media">
-              <img src="images/20 -  - 5X7.jpg" alt="RK Dishwash Gel 5 litre cans in green, pink and yellow — bulk bartan dhone ka liquid by Mamta Soap Works, Ulhasnagar" width="1200" height="857" loading="lazy" decoding="async">
-              <span class="product__badge">Dishwash Gel</span>
-              <button class="product__zoom" type="button" aria-label="View RK Dishwash Gel 5 ltr per can larger">
-                <svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg>
-              </button>
-            </div>
-            <div class="product__body">
-              <h3 class="product__title">RK Dishwash Gel</h3>
-              <p class="product__desc">Concentrated bartan dhone ka liquid that removes food smell, cuts tough grease and leaves utensils sparkling clean.</p>
-              <div class="product__specs">
-                <span class="spec">5 ltr per can</span><span class="spec">2 cans per box</span>
-              </div>
-              <a class="product__cta" href="#contact" data-enquire="RK Dishwash Gel (5 ltr per can)">
                 Enquire about this
                 <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
               </a>
@@ -434,7 +502,7 @@
             <div class="product__media">
               <img src="images/17 -  - 5X7.jpg" alt="RK Multipurpose Detergent Gel in yellow, green and pink — cleaning gel for utensils, floors and tiles by Mamta Soap Works, Ulhasnagar" width="1200" height="857" loading="lazy" decoding="async">
               <span class="product__badge">Multipurpose Gel</span>
-              <button class="product__zoom" type="button" aria-label="View RK Multipurpose Gel 1 ltr per bottle larger">
+              <button class="product__zoom" type="button" aria-label="View RK Multipurpose Gel 800 ml per bottle larger">
                 <svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg>
               </button>
             </div>
@@ -442,9 +510,9 @@
               <h3 class="product__title">RK Multipurpose Gel</h3>
               <p class="product__desc">Multipurpose cleaning gel for floors, tiles and general household cleaning in bulk catering sizes.</p>
               <div class="product__specs">
-                <span class="spec">1 ltr per bottle</span><span class="spec">12 bottles per box</span>
+                <span class="spec">800 ml per bottle</span><span class="spec">12 bottles per box</span>
               </div>
-              <a class="product__cta" href="#contact" data-enquire="RK Multipurpose Gel (1 ltr per bottle)">
+              <a class="product__cta" href="#contact" data-enquire="RK Multipurpose Gel (800 ml per bottle)">
                 Enquire about this
                 <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
               </a>
@@ -453,9 +521,9 @@
 
           <article class="product" data-cat="Multipurpose Gel">
             <div class="product__media">
-              <img src="images/38 -  - 5X7.jpg" alt="R.K. Multipurpose Detergent Gel 5 litre cans — bulk cleaning gel by Mamta Soap Works, Ulhasnagar" width="1200" height="855" loading="lazy" decoding="async">
+              <img src="images/38 -  - 5X7.jpg" alt="R.K. Multipurpose Detergent Gel 4.5 litre cans — bulk cleaning gel by Mamta Soap Works, Ulhasnagar" width="1200" height="855" loading="lazy" decoding="async">
               <span class="product__badge">Multipurpose Gel</span>
-              <button class="product__zoom" type="button" aria-label="View R.K. Multipurpose Gel 5 ltr per can larger">
+              <button class="product__zoom" type="button" aria-label="View R.K. Multipurpose Gel 4.5 ltr per can larger">
                 <svg class="ico" aria-hidden="true"><use href="#i-expand"></use></svg>
               </button>
             </div>
@@ -463,9 +531,9 @@
               <h3 class="product__title">R.K. Multipurpose Gel</h3>
               <p class="product__desc">Multipurpose cleaning gel for floors, tiles and general household cleaning in bulk catering sizes.</p>
               <div class="product__specs">
-                <span class="spec">5 ltr per can</span><span class="spec">2 cans per box</span>
+                <span class="spec">4.5 ltr per can</span><span class="spec">2 cans per box</span>
               </div>
-              <a class="product__cta" href="#contact" data-enquire="R.K. Multipurpose Gel (5 ltr per can)">
+              <a class="product__cta" href="#contact" data-enquire="R.K. Multipurpose Gel (4.5 ltr per can)">
                 Enquire about this
                 <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
               </a>
@@ -501,7 +569,7 @@
           <p class="eyebrow" data-reveal>Why Mamta</p>
           <h2 class="sec-title" data-reveal style="--d:80ms">What sets us apart</h2>
           <p class="lede" data-reveal style="--d:160ms">
-            Six things our distributors and retailers can count on, batch after batch.
+            Four things our distributors and retailers can count on, batch after batch.
           </p>
         </div>
 
@@ -522,27 +590,13 @@
 
           <article class="feature" data-reveal style="--d:160ms">
             <span class="feature__idx" aria-hidden="true">03</span>
-            <span class="feature__icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg></span>
-            <h3>Checked before it ships</h3>
-            <p>Rigorous quality control on every batch, so what leaves the works is exactly what you expect.</p>
-          </article>
-
-          <article class="feature" data-reveal style="--d:0ms">
-            <span class="feature__idx" aria-hidden="true">04</span>
-            <span class="feature__icon"><svg class="ico" aria-hidden="true"><use href="#i-truck"></use></svg></span>
-            <h3>Delivered on time</h3>
-            <p>Timely delivery and reliable service — dispatch schedules our buyers can actually plan around.</p>
-          </article>
-
-          <article class="feature" data-reveal style="--d:80ms">
-            <span class="feature__idx" aria-hidden="true">05</span>
             <span class="feature__icon"><svg class="ico" aria-hidden="true"><use href="#i-grid"></use></svg></span>
             <h3>A full shelf, one supplier</h3>
             <p>Bars, dishwash gels, fabric cleaners and multipurpose gels — the whole cleaning aisle from a single works.</p>
           </article>
 
-          <article class="feature" data-reveal style="--d:160ms">
-            <span class="feature__idx" aria-hidden="true">06</span>
+          <article class="feature" data-reveal style="--d:240ms">
+            <span class="feature__idx" aria-hidden="true">04</span>
             <span class="feature__icon"><svg class="ico" aria-hidden="true"><use href="#i-box"></use></svg></span>
             <h3>Built for bulk</h3>
             <p>Carton counts from 2 to 60 pieces, sized for retail shelves and for wholesale movement alike.</p>
@@ -559,9 +613,6 @@
             <figure class="about__photo">
               <img src="images/soap_tshirt.jpeg" alt="Yellow RK washing soap bar on a freshly washed white t-shirt — kum ghale jyada chale" width="537" height="538" loading="lazy" decoding="async">
             </figure>
-            <span class="about__stamp" aria-hidden="true">
-              <small>Est.</small><b>1978</b>
-            </span>
           </div>
 
           <div class="about__copy">
@@ -611,7 +662,7 @@
         <div class="faq" data-reveal>
           <details class="faq__item" open>
             <summary><span class="faq__q">What does Mamta Soap Works manufacture?</span><span class="faq__mark" aria-hidden="true"></span></summary>
-            <div class="faq__answer"><p>We manufacture RK washing soap bars (<span lang="hi-Latn">sabun</span>), concentrated dishwash gel, liquid fabric cleaner and multipurpose detergent gel. The range runs to 10 products across four categories, in pack sizes from 80 g bars up to 5 litre cans.</p></div>
+            <div class="faq__answer"><p>We manufacture RK washing soap bars (<span lang="hi-Latn">sabun</span>), concentrated dishwash gel, liquid fabric cleaner and multipurpose detergent gel. The range runs to 9 products across four categories, in pack sizes from 80 g bars up to 5 litre bottles.</p></div>
           </details>
 
           <details class="faq__item">
@@ -621,7 +672,7 @@
 
           <details class="faq__item">
             <summary><span class="faq__q">Do you supply washing soap and detergent wholesale?</span><span class="faq__mark" aria-hidden="true"></span></summary>
-            <div class="faq__answer"><p>Yes. We supply distributors, wholesalers and retailers in bulk, with carton counts from 2 pieces (5 litre cans) up to 60 pieces (80 g bars). Call <a href="tel:+912512708650">0251-2708650</a> or <a href="#contact">request a callback</a> for a price list.</p></div>
+            <div class="faq__answer"><p>Yes. We supply distributors, wholesalers and retailers in bulk, with carton counts from 2 pieces (4.5 litre cans) up to 60 pieces (80 g bars). Call <a href="tel:+912512708650">0251-2708650</a> or <a href="#contact">request a callback</a> for a price list.</p></div>
           </details>
 
           <details class="faq__item">
@@ -631,7 +682,7 @@
 
           <details class="faq__item">
             <summary><span class="faq__q">What sizes does RK Dishwash Gel come in?</span><span class="faq__mark" aria-hidden="true"></span></summary>
-            <div class="faq__answer"><p>RK Dishwash Gel is available in 1 litre bottles, and in 5 litre cans for catering and bulk use.</p></div>
+            <div class="faq__answer"><p>RK Dishwash Gel is available in 1 litre bottles, packed 6 bottles per box for retail and bulk supply.</p></div>
           </details>
 
           <details class="faq__item">
@@ -972,7 +1023,7 @@
         "@type": "ItemList",
         "@id": "https://mamtasoapworks.com/#products",
         "name": "RK cleaning products by Mamta Soap Works",
-        "numberOfItems": 10,
+        "numberOfItems": 9,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -1033,7 +1084,7 @@
             "position": 3,
             "item": {
               "@type": "Product",
-              "name": "Ramesh Washing Soap — 850 g packet",
+              "name": "Ramesh Washing Soap — 800 g packet",
               "image": "https://mamtasoapworks.com/images/6%20-%20%20-%205X7.jpg",
               "description": "Jain washing soap bar (RK sabun) for everyday kapda washing — made from plant-based oils with no animal fat.",
               "category": "Washing Soap",
@@ -1060,7 +1111,7 @@
             "position": 4,
             "item": {
               "@type": "Product",
-              "name": "RK Soap — 750 g packet",
+              "name": "RK Soap — 700 g packet",
               "image": "https://mamtasoapworks.com/images/8%20-%20%20-%205X7.jpg",
               "description": "Jain washing soap bar (RK sabun) for everyday kapda washing — made from plant-based oils with no animal fat.",
               "category": "Washing Soap",
@@ -1114,33 +1165,6 @@
             "position": 6,
             "item": {
               "@type": "Product",
-              "name": "RK Dishwash Gel — 5 ltr per can",
-              "image": "https://mamtasoapworks.com/images/20%20-%20%20-%205X7.jpg",
-              "description": "Concentrated bartan dhone ka liquid that removes food smell, cuts tough grease and leaves utensils sparkling clean.",
-              "category": "Dishwash Gel",
-              "brand": {
-                "@type": "Brand",
-                "name": "RK"
-              },
-              "manufacturer": {
-                "@id": "https://mamtasoapworks.com/#organization"
-              },
-              "offers": {
-                "@type": "Offer",
-                "url": "https://mamtasoapworks.com/#products",
-                "availability": "https://schema.org/InStock",
-                "priceCurrency": "INR",
-                "seller": {
-                  "@id": "https://mamtasoapworks.com/#organization"
-                }
-              }
-            }
-          },
-          {
-            "@type": "ListItem",
-            "position": 7,
-            "item": {
-              "@type": "Product",
               "name": "RK Fabric Cleaner — 3 ltr bottle",
               "image": "https://mamtasoapworks.com/images/rk_new_3lit.jpg",
               "description": "Liquid fabric cleaner for kapde — suitable for machine and bucket wash, and gentle enough to keep colours bright wash after wash.",
@@ -1165,7 +1189,7 @@
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 7,
             "item": {
               "@type": "Product",
               "name": "RK Fabric Cleaner — 5 ltr bottle",
@@ -1192,10 +1216,10 @@
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 8,
             "item": {
               "@type": "Product",
-              "name": "RK Multipurpose Gel — 1 ltr per bottle",
+              "name": "RK Multipurpose Gel — 800 ml per bottle",
               "image": "https://mamtasoapworks.com/images/17%20-%20%20-%205X7.jpg",
               "description": "Multipurpose cleaning gel for floors, tiles and general household cleaning in bulk catering sizes.",
               "category": "Multipurpose Gel",
@@ -1219,10 +1243,10 @@
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 9,
             "item": {
               "@type": "Product",
-              "name": "R.K. Multipurpose Gel — 5 ltr per can",
+              "name": "R.K. Multipurpose Gel — 4.5 ltr per can",
               "image": "https://mamtasoapworks.com/images/38%20-%20%20-%205X7.jpg",
               "description": "Multipurpose cleaning gel for floors, tiles and general household cleaning in bulk catering sizes.",
               "category": "Multipurpose Gel",
@@ -1255,7 +1279,7 @@
             "name": "What does Mamta Soap Works manufacture?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We manufacture RK washing soap bars (sabun), concentrated dishwash gel, liquid fabric cleaner and multipurpose detergent gel. The range runs to 10 products across four categories, in pack sizes from 80 g bars up to 5 litre cans."
+              "text": "We manufacture RK washing soap bars (sabun), concentrated dishwash gel, liquid fabric cleaner and multipurpose detergent gel. The range runs to 9 products across four categories, in pack sizes from 80 g bars up to 5 litre bottles."
             }
           },
           {
@@ -1271,7 +1295,7 @@
             "name": "Do you supply washing soap and detergent wholesale?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. We supply distributors, wholesalers and retailers in bulk, with carton counts from 2 pieces (5 litre cans) up to 60 pieces (80 g bars). Call 0251-2708650 or request a callback for a price list."
+              "text": "Yes. We supply distributors, wholesalers and retailers in bulk, with carton counts from 2 pieces (4.5 litre cans) up to 60 pieces (80 g bars). Call 0251-2708650 or request a callback for a price list."
             }
           },
           {
@@ -1287,7 +1311,7 @@
             "name": "What sizes does RK Dishwash Gel come in?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "RK Dishwash Gel is available in 1 litre bottles, and in 5 litre cans for catering and bulk use."
+              "text": "RK Dishwash Gel is available in 1 litre bottles, packed 6 bottles per box for retail and bulk supply."
             }
           },
           {
@@ -1328,7 +1352,7 @@
 
     /* ------------------------------------------------------------------
        Product catalogue.
-       The 10 products live in #productsGrid as real markup so search
+       The 9 products live in #productsGrid as real markup so search
        engines index them without executing JS. This reads that DOM once;
        to add, remove or reorder products, edit the HTML — nothing here
        needs to change, but the filter chips and their counts are static
@@ -1515,6 +1539,61 @@
       var clone = group.cloneNode(true);
       clone.setAttribute("aria-hidden", "true");
       track.appendChild(clone);
+    }
+
+    /* ================= Spotlight gallery =================
+       Progressive enhancement only. The strip is a real overflow container,
+       so swipe / trackpad / arrow-key scrolling already works without any of
+       this; the arrows and dots just give the interaction a visible handle
+       and are hidden unless `.js` is on <html>. Position is read back from
+       scrollLeft rather than tracked in a variable, so a manual scroll and a
+       button press can never disagree. */
+    var gallery = $("#fabGallery");
+    if (gallery) {
+      var slides = $$(".gallery__slide", gallery);
+      var dots = $$(".gallery__dot", $("#fabGalleryDots"));
+      var prevBtn = $(".gallery__nav--prev");
+      var nextBtn = $(".gallery__nav--next");
+      var galTicking = false;
+
+      function galIndex() {
+        var w = gallery.clientWidth;
+        return w ? Math.round(gallery.scrollLeft / w) : 0;
+      }
+
+      function galGoTo(i) {
+        i = Math.max(0, Math.min(slides.length - 1, i));
+        gallery.scrollTo({
+          left: i * gallery.clientWidth,
+          behavior: reduceMotion ? "auto" : "smooth"
+        });
+      }
+
+      function galSync() {
+        var i = galIndex();
+        dots.forEach(function (dot, n) {
+          dot.classList.toggle("is-active", n === i);
+          if (n === i) dot.setAttribute("aria-current", "true");
+          else dot.removeAttribute("aria-current");
+        });
+        prevBtn.disabled = i === 0;
+        nextBtn.disabled = i === slides.length - 1;
+      }
+
+      gallery.addEventListener("scroll", function () {
+        if (galTicking) return;
+        galTicking = true;
+        requestAnimationFrame(function () { galSync(); galTicking = false; });
+      }, { passive: true });
+
+      prevBtn.addEventListener("click", function () { galGoTo(galIndex() - 1); });
+      nextBtn.addEventListener("click", function () { galGoTo(galIndex() + 1); });
+      dots.forEach(function (dot, n) {
+        dot.addEventListener("click", function () { galGoTo(n); });
+      });
+
+      window.addEventListener("resize", galSync);
+      galSync();
     }
 
     /* ================= Products: filtering ================= */
