@@ -31,7 +31,7 @@ Do not merge or rebase between these branches; a diff between them is ~100 files
 
 Two files carry the whole site: `index.html` (markup + one inline `<script>`) and `css/common.css` (design system + every component).
 
-**No JS libraries and no third-party CSS.** Everything is vanilla JS in a single IIFE at the bottom of `index.html`. Bootstrap, jQuery and animate.css were removed in the 2026 redesign, and the bootstrap-icons CDN font went with it in the UI refresh — do not reintroduce any of them. **Google Fonts is now the only remote asset on the page.**
+**No JS libraries and no third-party CSS.** Site behaviour is vanilla JS in a single IIFE at the bottom of `index.html`. Bootstrap, jQuery and animate.css were removed in the 2026 redesign, and the bootstrap-icons CDN font went with it in the UI refresh — do not reintroduce any of them. Remote assets are Google Fonts and the asynchronous Google tag (`GTM-WVCNZXGP`) in the page head. Analytics destinations and settings are managed in Google Tag Manager.
 
 **Icons are an inline SVG sprite.** Near the top of `<body>` there is a `<svg class="sprite">` holding one `<symbol id="i-*" viewBox="0 0 24 24">` per icon; they are drawn with `<svg class="ico"><use href="#i-name"></use></svg>`. The `viewBox` must live on the `<symbol>` — a bare `<g>` gives `<use>` no coordinate system and the icon renders cropped. `.ico` sets `fill: none; stroke: currentColor`, both inherited properties, so glyphs pick up the surrounding text colour. Add an icon by adding a `<symbol>`; there is nothing to download.
 

@@ -84,8 +84,10 @@ browser, shows errors inline, and returns the visitor to `/?sent=1` for a succes
 ## Notes
 
 - No JavaScript frameworks and no third-party CSS — plain HTML, CSS and vanilla JS. Google
-  Fonts (Bricolage Grotesque + Manrope) is the only external resource; icons are an inline
-  SVG sprite rather than an icon font.
+  Fonts (Bricolage Grotesque + Manrope) supplies the fonts; icons are an inline SVG sprite
+  rather than an icon font.
+- The Google tag (`GTM-WVCNZXGP`) loads asynchronously in the page head. Analytics
+  destinations and settings are managed in Google Tag Manager.
 - Content stays visible if JavaScript fails: the animated start states are gated behind a
   `.js` class that the script adds on startup.
 - Animation is disabled automatically for visitors who set `prefers-reduced-motion`.
